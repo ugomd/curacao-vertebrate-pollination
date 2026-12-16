@@ -22,8 +22,8 @@ This dataset is licensed under a Creative Commons Attribution (CC-BY) 4.0 Licens
 
 ```
 hash://md5/2a42c1ce6bb5c3839146c14e4e9756a8  eml.xml
-hash://md5/bdae48d483e3be8b1eb1bd2143efc677  meta.xml
-hash://md5/c83e9f167fe4a10ab006b2e443f4a38a  occurrence.txt
+hash://md5/20276dc9153390a9084ed39aae2c1da8  meta.xml
+hash://md5/d3a4ec5557a40e9ff9feb49cf7ff31e5  occurrence.txt
 ```
 ### Schema 
 
