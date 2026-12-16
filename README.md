@@ -3,8 +3,11 @@ Date: 16.12.2026
 Title: Curaçao bird-flower interactions (preview)
 
 Authors: Ugo Diniz, Vidisha Bansal, Sara Diana Leonhardt
+
 Institution: Technical University of Munich	
+
 Contact: Ugo Diniz (ugomdiniz@gmail.com)	
+
 Reviewer: Jorrit Poelen	(jhpoelen@jhpoelen.nl)
 		
 Description: DwC-compliant dataset preview of bird-flower interactions in Curaçao, collected between March and May 2026 through direct observations of visitation from birds to plants in systematic transect walks. All interactions involve birds touching the reproductive parts of plants unless stated otherwise. Data were collected in the context of the Butterfly project (https://butterfly-europe.eu/), funded by EU Horizon (https://cordis.europa.eu/project/id/101181930). A random subset of 100 interactions of the full dataset is made available. 
