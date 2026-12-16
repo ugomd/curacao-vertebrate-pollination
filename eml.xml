@@ -1,0 +1,124 @@
+<eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1" xmlns:dc="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.2/eml.xsd" packageId="65c9103f-2fbf-414b-9b0b-e47ca96c5df2/v1.23" system="http://gbif.org" scope="system" xml:lang="eng">
+	<dataset>
+		<title xml:lang="eng">Curaçao bird-flower interactions (preview)</title>
+		<creator>
+			<individualName>
+				<givenName>Ugo</givenName>
+				<surName>Diniz</surName>
+			</individualName>
+			<organizationName>Technical University of Munich</organizationName>
+			<positionName>Research assitant</positionName>
+			<address>
+				<city>Freising</city>
+				<country>DE</country>
+			</address>
+			<electronicMailAddress>ugomdiniz@gmail.com</electronicMailAddress>
+			<userId directory="https://orcid.org/0000-0003-3360-8314</userId>
+		</creator>
+		<creator>
+			<individualName>
+				<givenName>Vidisha</givenName>
+				<surName>Bansal</surName>
+			</individualName>
+			<organizationName>Technical University of Munich</organizationName>
+			<positionName>Research assitant</positionName>
+			<address>
+				<city>Freising</city>
+				<country>DE</country>
+			</address>
+			<electronicMailAddress>vidisha.bansal@tum.de</electronicMailAddress>
+			<userId directory="https://orcid.org/0000-0003-1777-6916</userId>
+		</creator>
+		<creator>
+			<individualName>
+				<givenName>Sara Diana</givenName>
+				<surName>Leonhardt</surName>
+			</individualName>
+			<organizationName>Technical University of Munich</organizationName>
+			<positionName>Group leader</positionName>
+			<address>
+				<city>Freising</city>
+				<country>DE</country>
+			</address>
+			<electronicMailAddress>sara.leonhardt@tum.de</electronicMailAddress>
+			<userId directory="https://orcid.org/0000-0002-8154-9569</userId>
+		</creator>
+		<metadataProvider>
+			<individualName>
+				<givenName>Ugo</givenName>
+				<surName>Mendes Diniz</surName>
+			</individualName>
+			<organizationName>Technical University of Munich</organizationName>
+			<positionName>Research assistant</positionName>
+			<address>
+				<city>Freising</city>
+				<country>DE</country>
+			</address>
+			<electronicMailAddress>ugomdiniz@gmail.com</electronicMailAddress>
+			<userId directory="https://orcid.org/0000-0003-3360-8314</userId>
+		</metadataProvider>
+		<associatedParty>
+			<individualName>
+				<givenName>Jorrit</givenName>
+				<surName>Poelen</surName>
+			</individualName>
+			<electronicMailAddress>jhpoelen@jhpoelen.nl</electronicMailAddress>
+			<role>reviewer</role>
+		</associatedParty>
+		<pubDate> 2026-11-13 </pubDate>
+		<language>eng</language>
+		<abstract>
+			<para>Dataset preview of bird-flower interactions in Curaçao, collected between March and May 2026 through direct observations of visitation from birds to plants in systematic transect walks. All interactions involve birds touching the reproductive parts of plants unless stated otherwise. Data were collected in the context of the Butterfly project (https://butterfly-europe.eu/), funded by EU Horizon (https://cordis.europa.eu/project/id/101181930). A random subset of 100 interactions of the full dataset is made available</para>
+		</abstract>
+		<keywordSet>
+			<keyword>Occurrence</keyword>
+			<keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml</keywordThesaurus>
+		</keywordSet>
+		<intellectualRights>
+			<para>
+				This work is licensed under a
+				<ulink url="http://creativecommons.org/licenses/by/4.0/legalcode">
+					<citetitle>Creative Commons Attribution (CC-BY) 4.0 License</citetitle>
+				</ulink>
+				.
+			</para>
+		</intellectualRights>
+		<coverage>
+			<geographicCoverage>
+				<geographicDescription>Curaçao</geographicDescription>
+				<boundingCoordinates>
+					<westBoundingCoordinate>-69.16</westBoundingCoordinate>
+					<eastBoundingCoordinate>-68.74</eastBoundingCoordinate>
+					<northBoundingCoordinate>12.38</northBoundingCoordinate>
+					<southBoundingCoordinate>12.03</southBoundingCoordinate>
+				</boundingCoordinates>
+			</geographicCoverage>
+			<taxonomicCoverage>
+				<taxonomicClassification>
+					<taxonRankName>Class</taxonRankName>
+					<taxonRankValue>Aves</taxonRankValue>
+				</taxonomicClassification>
+			</taxonomicCoverage>
+		</coverage>
+		<maintenance>
+			<description>
+				<para> This dataset requires no maintenance. It will be increased in December 2027 after an additional field season, and the full dataset will be published in 2028 with the associated publication.</para>
+			</description>
+			<maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+		</maintenance>
+		<contact>
+			<individualName>
+				<givenName>Ugo</givenName>
+				<surName>Diniz</surName>
+			</individualName>
+			<organizationName>Technical University of Munich</organizationName>
+			<positionName>Research assistant</positionName>
+			<address>
+				<city>Freising</city>
+				<country>DE</country>
+			</address>
+			<electronicMailAddress>ugomdiniz@gmail.com</electronicMailAddress>
+			<userId directory="https://orcid.org/0000-0003-3360-8314</userId>
+		</contact>
+	</dataset>
+</eml:eml>
