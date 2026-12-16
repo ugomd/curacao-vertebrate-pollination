@@ -1,6 +1,7 @@
 ------
+#Title: Curaçao bird-flower interactions (preview)
+
 Date: 16.12.2026
-Title: Curaçao bird-flower interactions (preview)
 
 Authors: Ugo Diniz, Vidisha Bansal, Sara Diana Leonhardt
 
