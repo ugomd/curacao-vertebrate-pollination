@@ -59,5 +59,7 @@ idenfitiedByID		ORCID identifiers of those responsible for identifying the speci
 family			Name of the taxonomic family of the recorded bird species.
 
 scientificName		Scientific name (when known) of the occurrence (bird).
+
 associatedTaxa		Scientific name (when known) of the associated plant taxa of the occurrence (i.e., plant species whose flowers were visited).
+
 observationRemark	Remarks about the recorded interaction.
