@@ -7,13 +7,13 @@
 				<surName>Diniz</surName>
 			</individualName>
 			<organizationName>Technical University of Munich</organizationName>
-			<positionName>Research assitant</positionName>
+			<positionName>Research assistant</positionName>
 			<address>
 				<city>Freising</city>
 				<country>DE</country>
 			</address>
 			<electronicMailAddress>ugomdiniz@gmail.com</electronicMailAddress>
-			<userId directory="https://orcid.org/0000-0003-3360-8314</userId>
+			<userId directory="https://orcid.org">0000-0003-3360-8314</userId>
 		</creator>
 		<creator>
 			<individualName>
@@ -27,7 +27,7 @@
 				<country>DE</country>
 			</address>
 			<electronicMailAddress>vidisha.bansal@tum.de</electronicMailAddress>
-			<userId directory="https://orcid.org/0000-0003-1777-6916</userId>
+			<userId directory="https://orcid.org">0000-0003-1777-6916</userId>
 		</creator>
 		<creator>
 			<individualName>
@@ -41,7 +41,7 @@
 				<country>DE</country>
 			</address>
 			<electronicMailAddress>sara.leonhardt@tum.de</electronicMailAddress>
-			<userId directory="https://orcid.org/0000-0002-8154-9569</userId>
+			<userId directory="https://orcid.org">0000-0002-8154-9569</userId>
 		</creator>
 		<metadataProvider>
 			<individualName>
@@ -55,7 +55,8 @@
 				<country>DE</country>
 			</address>
 			<electronicMailAddress>ugomdiniz@gmail.com</electronicMailAddress>
-			<userId directory="https://orcid.org/0000-0003-3360-8314</userId>
+			<userId directory="https://orcid.org">0000-0003-3360-8314</userId>
+
 		</metadataProvider>
 		<associatedParty>
 			<individualName>
@@ -118,7 +119,7 @@
 				<country>DE</country>
 			</address>
 			<electronicMailAddress>ugomdiniz@gmail.com</electronicMailAddress>
-			<userId directory="https://orcid.org/0000-0003-3360-8314</userId>
+			<userId directory="https://orcid.org">0000-0003-3360-8314</userId>
 		</contact>
 	</dataset>
 </eml:eml>
