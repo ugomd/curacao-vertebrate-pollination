@@ -1,22 +1,16 @@
 ------
-#Title: Curaçao bird-flower interactions (preview)
+### Curaçao vertebrate-flower interactions (preview)
 
-Date: 16.12.2026
+### First release
+16.12.2026
 
-Authors: Ugo Diniz, Vidisha Bansal, Sara Diana Leonhardt
-
-Institution: Technical University of Munich	
-
-Contact: Ugo Diniz (ugomdiniz@gmail.com)	
-
-Reviewer: Jorrit Poelen	(jhpoelen@jhpoelen.nl)
+### Authors 
+Ugo Mendes Diniz, Vidisha Bansal, Sara Diana Leonhardt (Technical University of Munich). Contact: Ugo Diniz (ugomdiniz@gmail.com). Reviewer: Jorrit Poelen	(jhpoelen@jhpoelen.nl)
 		
-Description: DwC-compliant dataset preview of bird-flower interactions in Curaçao, collected between March and May 2026 through direct observations of visitation from birds to plants in systematic transect walks. All interactions involve birds touching the reproductive parts of plants unless stated otherwise. Data were collected in the context of the Butterfly project (https://butterfly-europe.eu/), funded by EU Horizon (https://cordis.europa.eu/project/id/101181930). A random subset of 100 interactions of the full dataset is made available. 
+### Description
+DwC-compliant dataset preview of vertebrate-flower interactions in Curaçao, collected between March and May 2026 through direct observations of visitation from birds to plants in systematic transect walks. All interactions involve birds touching the reproductive parts of plants unless stated otherwise. Data were collected in the context of the Butterfly project (https://butterfly-europe.eu/), funded by EU Horizon (https://cordis.europa.eu/project/id/101181930). A random subset of 100 interactions of the full dataset is made available. This publications is configured to be indexed by Global Biotic Interactions (GloBI, https://globalbioticinteractions.org). This dataset is licensed under a Creative Commons Attribution (CC-BY) 4.0 License.	
 
-This dataset is licensed under a Creative Commons Attribution (CC-BY) 4.0 License.	
------
-
-# Files
+### Files
 
 hash://md5/6cc97dc5955fbd3d40631726b6c23bff   occurrence.txt
 
@@ -24,7 +18,7 @@ hash://md5/e8def6b739671a51d14fd5366d774167   meta.xml
 
 hash://md5/81fe79dd771da6c89ad31a46f60f07fc   eml.xml
 
-# Data columns in occurrence.txt
+### Data columns in occurrence.txt
 		
 Number			Sequential number for ordering occurrences.
 
