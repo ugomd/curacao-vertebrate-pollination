@@ -8,17 +8,28 @@
 Ugo Mendes Diniz, Vidisha Bansal, Sara Diana Leonhardt (Technical University of Munich). Contact: Ugo Diniz (ugomdiniz@gmail.com). Reviewer: Jorrit Poelen	(jhpoelen@jhpoelen.nl)
 		
 ### Description
-DwC-compliant dataset preview of vertebrate-flower interactions in Curaçao, collected between March and May 2026 through direct observations of visitation from birds to plants in systematic transect walks. All interactions involve birds touching the reproductive parts of plants unless stated otherwise. Data were collected in the context of the Butterfly project (https://butterfly-europe.eu/), funded by EU Horizon (https://cordis.europa.eu/project/id/101181930). A random subset of 100 interactions of the full dataset is made available. This publications is configured to be indexed by Global Biotic Interactions (GloBI, https://globalbioticinteractions.org). This dataset is licensed under a Creative Commons Attribution (CC-BY) 4.0 License.	
+DwC-compliant dataset preview of vertebrate-flower interactions in Curaçao, collected between March and May 2026 through direct observations of visitation from birds to plants in systematic transect walks. All interactions involve birds touching the reproductive parts of plants unless stated otherwise. Data were collected in the context of the Butterfly project (https://butterfly-europe.eu/), funded by EU Horizon (https://cordis.europa.eu/project/id/101181930). A random subset of 100 interactions of the full dataset is made available. 
+
+### Indexing
+[![GloBI Review by Elton](../../actions/workflows/review.yml/badge.svg)](../../actions/workflows/review.yml) [![DOI](https://zenodo.org/badge/26293374.svg)](https://zenodo.org/badge/latestdoi/26293374) [![GloBI](https://api.globalbioticinteractions.org/interaction.svg?accordingTo=globi:ugomd/curacao-vertebrate-pollination)](https://globalbioticinteractions.org/?accordingTo=globi:ugomd/curacao-vertebrate-pollination)
+
+This publications is configured to be indexed by Global Biotic Interactions (GloBI, https://globalbioticinteractions.org). 
+
+### License 
+This dataset is licensed under a Creative Commons Attribution (CC-BY) 4.0 License.	
 
 ### Files
-occurrence.txt (hash://md5/6cc97dc5955fbd3d40631726b6c23bff)
 
-meta.xml (hash://md5/e8def6b739671a51d14fd5366d774167)
+```
+hash://md5/2a42c1ce6bb5c3839146c14e4e9756a8  eml.xml
+hash://md5/20276dc9153390a9084ed39aae2c1da8  meta.xml
+hash://md5/d3a4ec5557a40e9ff9feb49cf7ff31e5  occurrence.txt
+```
+### Schema 
 
-eml.xml (hash://md5/81fe79dd771da6c89ad31a46f60f07fc)
+Data columns in occurrence.txt
 
-### Data columns in occurrence.txt
-		
+```		
 Number			Sequential number for ordering occurrences.
 
 eventNumber		Sequential number for ordering sampling events.
@@ -60,3 +71,6 @@ scientificName		Scientific name (when known) of the occurrence (bird).
 associatedTaxa		Scientific name (when known) of the associated plant taxa of the occurrence (i.e., plant species whose flowers were visited).
 
 observationRemark	Remarks about the recorded interaction.
+```
+
+

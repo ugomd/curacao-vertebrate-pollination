@@ -4,8 +4,8 @@
          xsi:schemaLocation="http://rs.tdwg.org/dwc/text/ http://rs.tdwg.org/dwc/text/tdwg_dwc_text.xsd">
 
     <core encoding="UTF-8"
-          fieldsTerminatedBy="&#9;"
-          linesTerminatedBy="&#10;"
+          fieldsTerminatedBy="\t"
+          linesTerminatedBy="\n"
           ignoreHeaderLines="1"
           rowType="http://rs.tdwg.org/dwc/terms/Occurrence">
 
